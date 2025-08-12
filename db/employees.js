@@ -1,4 +1,4 @@
-const employees = [
+module.exports = [
   { id: 1, name: "Carolynn McGinlay" },
   { id: 2, name: "Lodovico Filon" },
   { id: 3, name: "Jefferey Wahlberg" },
@@ -11,4 +11,3 @@ const employees = [
   { id: 10, name: "Gwen Grollmann" },
 ];
 
-export default employees;
